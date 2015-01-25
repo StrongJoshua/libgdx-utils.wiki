@@ -1,0 +1,1 @@
+The classes included in this package are not specific toward any facet of LibGdx and can be used anywhere.
