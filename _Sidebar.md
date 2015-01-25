@@ -1,6 +1,6 @@
 Table of Contents
 =================
-* Home
+* [[Home]]
 * General
  * Array Utils
 * Input/Ouput
