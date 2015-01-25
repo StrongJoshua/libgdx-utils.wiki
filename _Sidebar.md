@@ -5,7 +5,7 @@ Table of Contents
  * Array Utils
 * Input/Ouput
  * Read Write Objects
-*Game
+* Game
  * 2D Level Creation
   * Simple Map Generator
 * Tests
