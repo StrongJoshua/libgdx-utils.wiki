@@ -1,7 +1,7 @@
 Table of Contents
 =================
 * [[Home]]
-* General
+* [[General]]
  * Array Utils
 * Input/Ouput
  * Read Write Objects
