@@ -7,6 +7,6 @@ Table of Contents
  * Read Write Objects
 * Game
  * 2D Level Creation
-  * Simple Map Generator
+   * Simple Map Generator
 * Tests
  * Box2D Test
